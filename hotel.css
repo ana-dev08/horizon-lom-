@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Advent+Pro:ital,wght@0,100..900;1,100..900&family=Dancing+Script:wght@400..700&display=swap');
+html{
+    scroll-behavior: smooth;
+}
+img{
+    width: 300px;
+    height: 200px;
+}
+body{
+    font-family: 'advent pro', sans-serif;
+    margin: 0;
+    padding: 0;
+    z-index: 0;
+}
+ul{
+    margin: 0;
+    padding: 0;
+}
+li{
+    list-style-type: none;
+}
+h2{
+    text-transform: uppercase;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 2em;
+}
+a{
+    text-decoration: none;
+    color:black;
+}
+
+/************************ navbar ************************/
+header nav{
+    z-index: 5;
+    overflow: hidden;
+    background-color: #fffae1;
+    position: fixed;
+    width: 100%;
+    opacity: 0.95;
+}
+header li{
+    float: right;
+    font-size: 1.2em;
+}
+header li a{
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    padding: 18px 16px;
+}
+#logo{
+    font-family: 'dancing sript', cursive;
+    font-weight: blod;
+    float: left;
+}
+
+/****************** image principale****************/
+#imp{
+    padding-top: 30px;
+    background: url(image-principale.jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%, 50%;
+    height: 799px;
+    background-attachment: fixed;
+}
+h1{
+    font-family: "dancing script" , cursive;
+    text-align: center;
+    color: #01013c;
+    font-size: 6em;
+    margin-top: 110px;
+    text-shadow: 0px 5px 8px rgb(243, 176, 88);
+}
+#prt{
+    height: 1px;
+    width: 25%;
+    margin: -3px auto;
+    background-color: #fffae1;
+    box-shadow: 0px 2px 3px #01013c;
+}
+#imp h3{
+    text-align: center;
+    color: antiquewhite;
+    font-size: 3em;
+    text-shadow: 0px 3px 5px #01013c;
+}
+
+/*************présentation**********/
+#presentaton{
+    background-color: #fffae1;
+    padding: 10px 0px 100px 0px;
+}
+#textintro{
+    padding: 0px 25%;
+}
+#prestation{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 30px 10%;
+}
+.imageprestation h4{
+    font-family: sans-serif;
+    text-align: center;
+    font-size: 1.8em;
+    margin: 15px;
+    font-weight: 300;
+}
+.imageprestation img{
+    border-radius: 15px;
+    box-shadow: 0 0 5px #002200;
+}
+.imageprestation img:hover{
+    box-shadow: 0 0 8px #01013c;
+    opacity: 0.9;
+    transition: 0.3s ease-in-out;
+}
+
+/************ tourisme***********/
+#tourisme{
+    padding-bottom: 100px;
+    height: auto;
+    background-color: #f1f2f6;
+    padding: 1px 2;
+}
+#tourisme h2{
+    padding-top: 60px;
+    font-family: cursive;
+    font-style: italic;
+}
+#ocean{
+    background-image:url(ocean1.jpg) ;
+}
+#chateau{
+    background-image:url(chateau1.jpg) ;
+}
+#phare{
+    background-image:url(phare1.jpg) ;
+}
+#vignoble{
+    background-image:url(vignoble1.jpg) ;
+}
+#ocean p{
+    background-color: rgb(245, 183, 138);
+    box-shadow: 2px 2px 8px rgb(117, 76, 47);
+}
+#chateau p{
+    background-color: rgb(130, 170, 198);
+    box-shadow: 2px 2px  8px rgb(23, 51, 121);
+}
+#phare p{
+    background-color: rgb(184, 143, 81);
+    box-shadow: 2px 2px  8px rgb(93, 65, 13);
+}
+#vignoble p{
+    background-color: rgb(83, 113, 7);
+    box-shadow: 2px 2px 8px rgb(20, 61, 2);
+}
+#tourisme li{
+    margin: 65px 100px 0 100px;
+    height: 226px;
+    width: 45%;
+    max-width:400px ;
+    background-position: 50% , 50%;
+    background-size: cover;
+    float: left;
+    border-radius: 15px;
+    box-shadow: 0px 0px 6px #004400;
+}
+#tourisme li:hover{
+    opacity: 0.9;
+    box-shadow: 0px 0px 15px #004400;
+}
+#tourisme ul{
+    display: flex;
+    flex-wrap: wrap;
+}
+#tourisme p{
+    height: 45px;
+    width: 235px;
+    float: right;
+    margin: 50px -180px 0 0 ;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 1.4em;
+    font-weight: 600;
+    padding-top: 15px;
+}
+
+/*****************footer*************/
+footer{
+    box-shadow: -1px 0 8px black;
+    background-color: #a9a9a9;
+    color: white;
+    text-align: center;
+    padding: 20px 0 10px 0;
+    text-align: center;
+}
+form{
+    margin: 0 auto;
+    max-width: 900px;
+
+}
+input, textarea, button{
+    border: none;
+    width: 55%;
+    padding: 15px 10px;
+    margin: 1px 0;
+    font-size: 1.2em;
+    font-family: sans-serif;
+    border-radius: 15px;
+    outline: none;
+}
+textarea{
+    height: 122px;
+}
+button{
+    width: 45%;
+    border-radius: 25px;
+    margin-top: 15px;
+    margin-bottom: 45px;
+    background-color: #fffae1;
+    font-size: 1.3em;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+}
+button:hover{
+    color: azure;
+    background-color: #5d7b8c;
+    cursor: pointer;
+}
+#deuxiemetrait{
+    height: 1px;
+    width: 85%;
+    background-color: #fffae1;
+    margin: 40px auto;
+}
+#copyrighteticons{
+    display: flex;
+    margin-bottom: 15px;
+    padding: 0 10%;
+}
+#copygight{
+    width: 50%;
+    text-align: left;
+    color: #f1f2f6;
+}
+#icons{
+    width: 90%;
+    text-align: right;
+}
+#icons a{
+    display: inline-block;
+    margin: 0 15px;
+    font-size: 1.4em;
+    color: rgb(8, 8, 8);
+    transition: 0.2s ease-in-out;
+}
+#icons a:hover{
+    transform: scale(1.5);
+    
+}
